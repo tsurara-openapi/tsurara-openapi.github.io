@@ -15,8 +15,8 @@
     "translations": "node scripts/check-translations.mjs"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.5.0",
-    "@astrojs/starlight": "0.43.3",
-    "astro": "7.5.2"
+    "@astrojs/markdown-satteri": "0.5.1",
+    "@astrojs/starlight": "0.43.4",
+    "astro": "7.5.3"
   }
 }
